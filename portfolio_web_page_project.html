@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amritha KP Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+    body {
+      background: linear-gradient(135deg, #050505, #0f172a);
+      color: #f9fafb;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(90deg, #6366f1, #06b6d4);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: bold;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #020617;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #e0f2fe;
+      padding: 1rem;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #1e293b;
+      color: #38bdf8;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+    section {
+      margin-bottom: 25px;
+      background: #020617;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(56,189,248,0.1);
+      transition: 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(99,102,241,0.3);
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      color: #38bdf8;
+    }
+
+    p {
+      color: #e2e8f0;
+    }
+
+    .about-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .about-box img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      box-shadow: 0 0 15px #38bdf8;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: linear-gradient(90deg, #6366f1, #06b6d4);
+      color: white;
+      padding: 6px 14px;
+      margin: 5px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .skills span:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav { flex-direction: column; }
+      .about-box { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi I am Amritha KP!</h1>
+    <p>Emerging Software Engineer | Problem Solver | Tech Enthusiast</p>
+    <div style="margin-top:15px; display:flex; justify-content:center;">
+      <div style="background:#020617; padding:12px 20px; border-radius:10px; box-shadow:0 0 15px rgba(56,189,248,0.3); font-size:14px; color:#e2e8f0;">
+        🎓<br>
+        Vimal Jyothi Engineering College<br>
+        Chemperi, Kannur, Kerala
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-box" style="justify-content:center; text-align:center;">
+        
+        
+        <p>
+          I am Amritha KP, an emerging Software Engineer focused on mastering C++, Python, and HTML/CSS. 
+          As a first-year Computer Science student, I am building a rigorous foundation in Data Structures 
+          and Algorithmic Logic I am a high-impact learner dedicated to transforming technical fundamentals into scalable, real-world solutions.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>C++, Python, HTML, CSS, Data Structures, UI/UX</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>
+        <strong>Campus Connect</strong>: 
+        <a href="https://animated-dark-web.preview.emergentagent.com/" target="_blank" style="color:#38bdf8;">
+          https://animated-dark-web.preview.emergentagent.com/
+        </a>
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:amrithapradishbabu@gmail.com" style="color:#38bdf8;">amrithapradishbabu@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/amritha-pradish-93b10337a" target="_blank">amritha-pradish</a></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Amritha KP | Portfolio</p>
+  </footer>
+
+</body>
+</html>
